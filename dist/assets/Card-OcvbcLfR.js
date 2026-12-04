@@ -1,1 +1,0 @@
-import{l as a,t as n}from"./index-BvEYFQpr.js";function d({children:r,className:o="",hoverable:e=!1,as:s="div"}){return a.jsx(s,{className:n("border border-espresso/12 bg-cream rounded-none transition-colors duration-300",e&&"hover:border-caramel/60",o),children:r})}export{d as C};
